@@ -1,1 +1,1 @@
-[https://i.redd.it/wd1q6dag0ohh1.gif](https://64.media.tumblr.com/b01117ecb87449eb0050bcca55a6e481/b0aa81ea7d5142b7-de/s540x810/11b38fcb4e8c928d2487af77522a0f4a3e5bdf7d.gifv)
+<img width="480" height="259" alt="castle-in-the-sky-pazu-and-sheeta" src="https://github.com/user-attachments/assets/5b4ebaac-f5be-48bc-a63c-03df6336f30c" />
